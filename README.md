@@ -16,10 +16,10 @@ Learning Facilitator at Boston University, Faculty of Computing and Data Science
 | Portfolio and AI guides | This portfolio, with a RAG chatbot, a resume guide, an art guide, and a Tanaga poetry guide in one Node.js app | https://cfornesa.com |
 | AugmentrART | A universe gallery for interactive, AI-assisted art. Your assets. Your world. Code: https://github.com/cfornesa/augmentrart-app | https://augmentrart.com |
 | Justice Data Viz | Six interactive data exhibits on justice data, built with PHP, MySQL, and Three.js. Code: https://github.com/cfornesa/justicedataviz | https://justicedataviz.com |
-| Augment Humankind | An immersive interactive art collection, and the design source for AugmentrART | https://augmenthumankind.com |
+| Augment Humankind | An immersive interactive art collection, and the design source for AugmentrART. Code: https://github.com/cfornesa/augment-humankind | https://augmenthumankind.com |
 | My Own Making | A weekly problem-discovery tool for founders | https://myownmaking.com |
 
-Code for the portfolio lives in node-portfolio, pinned below. AugmentrART and Justice Data Viz code is public at the links above. The remaining featured projects join the pins as their repos go public.
+Code for the portfolio lives in node-portfolio, pinned below. Every featured project's code is public at the links above, and each repo is pinned below.
 
 ## Tools
 
